@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Merriweather', serif;
+    background: #FDF6EC;
+    scroll-behavior: smooth;
+  }
+  .bolo{
+    height: 300px;
+  width: 300px;
+  border-radius: 30px;
+  display: block;       /* importante para margin auto funcionar */
+  margin: 20px auto;    /* centraliza horizontalmente */
+  
+  }
+
+  .barra {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #4B2E2B, #B22222);
+    color: #FDF6EC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    border-bottom: 4px solid #D2A679;
+    box-sizing: border-box;
+    z-index: 10;
+  }
+
+  .logo {
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .cacto {
+    width: 6px;
+    height: 28px;
+    background: #D2A679;
+    position: relative;
+    margin-right: 10px;
+    border-radius: 3px;
+  }
+  .cacto::before,
+  .cacto::after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 14px;
+    background: #D2A679;
+    border-radius: 3px;
+  }
+  .cacto::before {
+    left: -8px;
+    top: 6px;
+  }
+  .cacto::after {
+    right: -8px;
+    top: 10px;
+  }
+
+  nav {
+    display: flex;
+    gap: 16px;
+  }
+
+  nav a {
+    color: #FDF6EC;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+  }
+
+  nav a.active {
+    color: #D2A679; /* link ativo */
+  }
+
+  @media (max-width: 600px) {
+    .logo {
+      font-size: 16px;
+    }
+    nav a {
+      font-size: 13px;
+      padding: 4px;
+    }
+  }
+
+  main {
+    padding-top: 80px;
+  }
+
+  section {
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  #inicio { background: #FDF6EC; }
+  #receita { background: #FFF2E0; }
+  #historia { background: #FFE5D4; }
+
+  h1 {
+    margin-top: 0;
+    font-size: 28px;
+    color: #4B2E2B;
+  }
+
+  p, li {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4B2E2B;
+  }
+
+  ul {
+    padding-left: 20px;
+  }
+
+</style>
+</head>
+<body>
+
+<header class="barra">
+  <div class="logo">
+    <div class="cacto"></div>
+    Bolo de Rolo
+  </div>
+  <nav>
+    <a href="#inicio" class="menu-link">Início</a>
+    <a href="#receita" class="menu-link">Receita</a>
+    <a href="#historia" class="menu-link">História</a>
+  </nav>
+</header>
+
+<main>
+  <section id="inicio">
+    <h1>Início</h1>
+    <p>Bem-vindo ao portal do Bolo de Rolo! Aqui você vai aprender a preparar essa deliciosa iguaria típica do Nordeste, diretamente de Pernambuco, e ainda conhecer sua história e tradição.</p>
+    <img class="bolo" src="bolo.jpg" alt="">
+</section>
+
+  <section id="receita">
+    <h1>Receita de Bolo de Rolo</h1>
+    
+    <h2>Ingredientes</h2>
+    <ul>
+      <li>6 ovos</li>
+      <li>150g de açúcar</li>
+      <li>150g de manteiga sem sal, em temperatura ambiente</li>
+      <li>150g de farinha de trigo peneirada</li>
+      <li>1 pitada de sal</li>
+      <li>Doce de goiaba para recheio</li>
+      <li>Farinha de trigo para polvilhar</li>
+    </ul>
+
+    <h2>Modo de Preparo</h2>
+    <ol>
+      <li>Preaqueça o forno a 180°C. Unte uma assadeira retangular (30x40cm) e polvilhe com farinha de trigo.</li>
+      <li>Bata a manteiga com o açúcar até formar um creme claro.</li>
+      <li>Adicione os ovos, um a um, batendo bem a cada adição.</li>
+      <li>Acrescente a farinha de trigo e o sal, misturando delicadamente até a massa ficar homogênea.</li>
+      <li>Divida a massa em pequenas porções e espalhe finamente na assadeira.</li>
+      <li>Leve ao forno por 5 a 7 minutos até assar levemente (não deixe dourar).</li>
+      <li>Retire do forno e espalhe uma camada fina de doce de goiaba sobre a massa.</li>
+      <li>Enrole a massa ainda morna, formando um rocambole bem apertado.</li>
+      <li>Repita o processo com as porções restantes, sobrepondo cada camada de massa enrolada.</li>
+      <li>Depois de montado, corte o bolo em fatias finas e sirva.</li>
+    </ol>
+
+    <h2>Dicas</h2>
+    <ul>
+      <li>Para enrolar facilmente, use papel manteiga ou um pano limpo.</li>
+      <li>Não deixe assar demais, pois a massa precisa ficar maleável para enrolar.</li>
+      <li>O recheio de goiaba pode ser substituído por doce de leite ou chocolate, se desejar uma variação.</li>
+    </ul>
+  </section>
+
+  <section id="historia">
+    <h1>História</h1>
+    <p>O Bolo de Rolo é uma tradição pernambucana com mais de 100 anos. Surgiu como uma adaptação do bolo português “Bolo de Enrolar”, mas ganhou identidade própria no Nordeste, com camadas finíssimas de massa e recheio de goiaba. É considerado Patrimônio Imaterial de Pernambuco e símbolo da doçaria regional.</p>
+  </section>
+</main>
+
+<script>
+  const sections = document.querySelectorAll('section');
+  const navLinks = document.querySelectorAll('.menu-link');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 100;
+      if (pageYOffset >= sectionTop) {
+        current = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === '#' + current) {
+        link.classList.add('active');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
